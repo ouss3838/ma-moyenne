@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
 <title>Ma moyenne</title>
 <meta name="claude:search" content="A cozy French grade average calculator for students (calcul de moyenne sur 20 avec coefficients). Add subjects and grades with coefficients, see the weighted average on a big gauge with a hand-drawn sticky-note mascot that reacts, the mention, and a simulator that tells which grade you need next to reach a goal. Soft peach colours and hand-written lettering, like a cute school grade tracker.">
 <meta name="theme-color" content="#FFE3D3">
@@ -17,8 +17,9 @@
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#FFE3D3,#241B21);--card:light-dark(#FFF8F3,#352930);--ink:light-dark(#1F2A2E,#FBEDE3);--soft:light-dark(#8A7F7A,#C9B8B0);--yel:#FFD35C;--acc:#E8674A;--grn:#8CC084;--blu:#7FB6E0;--line:light-dark(#1F2A2E,#FBEDE3);--in:light-dark(#fff,#2A2026)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+html,body,button,input,select,a,label{touch-action:manipulation}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip}
+body{-webkit-text-size-adjust:100%;margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip}
 main{max-width:560px;margin:0 auto;padding:14px 14px 48px}
 button,input,select{font:inherit;color:inherit}
 input,select{font-size:16px}
